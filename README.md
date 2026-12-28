@@ -6,7 +6,7 @@ Order food from any AI assistant. Twiggy Genie is three pieces that share one se
 - **Twiggy MCP server** at `/mcp`: Streamable HTTP, one bearer token per user, typed tools.
 - **Genie**: a web chat with a visible tool trace and a live cart. It reaches Twiggy only through the MCP server, like any other assistant.
 
-**Live:** https://twiggy-genie-3j9p.onrender.com, with MCP at `https://twiggy-genie-dbn7.onrender.com`. It runs on a free plan, so the first request after a quiet spell can take about a minute.
+**Live:** https://twiggy-genie-dbn7.onrender.com, with MCP at `https://twiggy-genie-dbn7.onrender.com/mcp`. It runs on a free plan, so the first request after a quiet spell can take about a minute.
 
 One rule shapes the design: **the language model can fill a cart, but only code can place an order.** [ARCHITECTURE.md](ARCHITECTURE.md) explains how and why.
 
